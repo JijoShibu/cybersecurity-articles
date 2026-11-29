@@ -1,6 +1,6 @@
 # Cybersecurity articles
 
-Fifteen articles by [Jijo Shibu](https://medium.com/@jijoshibuwork), first published between April and July 2026. Each entry links to a GitHub reading copy with its original date and publication. Four entries are labeled as selected excerpts.
+Sixteen articles by [Jijo Shibu](https://medium.com/@jijoshibuwork), first published between April and November 2026. Each entry links to a GitHub reading copy with its original date and publication. Four entries are labeled as selected excerpts.
 
 New to cybersecurity? Start with the [CIA triad](foundations/cia-triad.md), then explore [network ports and protocols](foundations/network-ports-and-protocols.md). For a security operations reading path, start with [SIEM tools](security-operations/siem-tools.md) and follow with the [hospital breach excerpt](security-operations/hospital-breach.md).
 
@@ -32,6 +32,7 @@ New to cybersecurity? Start with the [CIA triad](foundations/cia-triad.md), then
 | [What Is CSRF (Cross-Site Request Forgery)? Your Browser Is a Weapon — You Just Don’t Know It Yet](web-and-identity/csrf.md) | 2026-06-10 | System Weakness | Selected excerpt |
 | ['curl' in Kali Linux: Your Secret Weapon for Talking to the Internet](web-and-identity/curl.md) | 2026-06-22 | Medium | Article |
 | [NTLM Explained in Plain English](web-and-identity/ntlm.md) | 2026-06-30 | System Weakness | Article |
+| [PHP2Shell Explained in Plain English: Two Critical PHP Bugs](web-and-identity/php2shell.md) | 2026-11-29 | Medium | Article |
 
 ## Security operations and incident response
 
