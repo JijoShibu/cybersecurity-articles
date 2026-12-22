@@ -6,6 +6,8 @@ New to cybersecurity? Start with the [CIA triad](foundations/cia-triad.md), then
 
 **Practice after reading.** After the SIEM guide, [put two sign-ins in time order](https://github.com/JijoShibu/soc-auth-investigation#three-minute-timeline-check) in three minutes, then [try the 15-minute sign-in investigation](https://github.com/JijoShibu/soc-auth-investigation/blob/main/challenge.md).
 
+**Five-minute SOC exercise.** [The PHP patch is installed. Can you close the alert?](web-and-identity/php-patch-verification.md) Read three records, make a decision, and reveal the worked answer.
+
 ## Security fundamentals and infrastructure
 
 | Article | First published | Publication | GitHub edition |

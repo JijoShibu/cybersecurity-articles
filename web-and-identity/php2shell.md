@@ -2,6 +2,8 @@
 
 By **Jijo Shibu** · November 29, 2026 · [Originally published on Medium](https://medium.com/@jijoshibuwork/php2shell-explained-in-plain-english-two-critical-php-bugs-bbd415c9b545)
 
+[Jump to the defender checklist](#why-it-matters-for-sysadmins-and-defenders)
+
 *Web Server Security*
 
 *How two flaws deep inside PHP’s engine put millions of websites at risk in October 2026, and what every beginner should know about them.*
@@ -165,6 +167,8 @@ This is the section to bookmark. If you run anything that uses PHP, here is the 
 - **Use a WAF as a backstop, not a fix.** A web application firewall can block some patterns while you patch. It cannot repair PHP’s memory handling.
 - **Limit blast radius.** Give PHP the fewest permissions it needs, and keep secrets and cloud roles narrow.
 
+**Practice patch verification:** [The PHP patch is installed. Can you close the alert?](php-patch-verification.md) Try this five-minute exercise using three fictional records.
+
 **Pro Tip:** Patching is like fixing the mail room, but you also have to check whether anyone slipped through while it was broken. Fix first, then investigate.
 
 ## Common Misconceptions
@@ -231,6 +235,8 @@ If the basics clicked and you want to go further, here’s what to explore next:
 **Q8:** Any two of 8.5.12, 8.4.27, 8.3.36, or 8.2.35.
 
 **Q9:** Running PHP workers keep using the old code until they are restarted or replaced.
+
+[Apply this answer to a fictional patch ticket](php-patch-verification.md).
 
 **Q10:** The CISA KEV catalog is a public list of vulnerabilities that are known to be exploited in real attacks, and the PHP2Shell CVEs were added on October 26, 2026. Check CISA’s site to confirm and read the details.
 
